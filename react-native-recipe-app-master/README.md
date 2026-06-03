@@ -48,3 +48,12 @@ cd mobile
 npm install
 npx expo start
 ```
+
+
+
+https://github.com/user-attachments/assets/18b89db9-c51d-4d9e-89d4-e71d7641716e
+
+
+
+
+
